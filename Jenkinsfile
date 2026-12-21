@@ -23,7 +23,7 @@ pipeline {
             steps {
                 sh 'docker stop my-website-container || true'
                 sh 'docker rm my-website-container || true'
-                sh 'docker run -d --name my-website-container -p 8080:80 ${IMAGE_NAME}:${IMAGE_TAG}'
+                sh 'docker run -d --name my-website-container -p 8081:80 ${IMAGE_NAME}:${IMAGE_TAG}'
             }
         }
     }
