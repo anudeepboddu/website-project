@@ -15,7 +15,7 @@ pipeline {
 
         stage('Test') {
             steps {
-                sh 'docker run --rm -p 8080:80 ${IMAGE_NAME}:${IMAGE_TAG} & sleep 2 && curl -sf http://localhost:8080 && docker kill $(docker ps -q)'
+                sh 'docker run --rm -p 8081:80 ${IMAGE_NAME}:${IMAGE_TAG} & sleep 2 && curl -sf http://localhost:8080 && docker kill $(docker ps -q)'
             }
         }
 
