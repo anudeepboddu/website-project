@@ -27,10 +27,4 @@ pipeline {
             }
         }
     }
-
-    post {
-        always {
-            sh 'docker rm -f my-website-container || true'
-        }
-    }
 }   
